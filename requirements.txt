@@ -2,5 +2,4 @@ pydantic[email]==2.14.4
 requests==2.34.2
 httpx==0.29.0
 setuptools==84.2.1
-vcrpy==9.4.2; python_version >= "3.11"
-vcrpy==8.3.0; python_version < "3.11"
+vcrpy==9.4.2
