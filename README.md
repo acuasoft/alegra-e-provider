@@ -5,9 +5,9 @@ This project provides an API client for the Alegra platform using the `pydantic`
 ## Installation
 
 1. Clone the repository.
-2. Install the required dependencies:
+2. Install the package, plus the test dependencies if you are going to run the tests:
    ```sh
-   pip install -r requirements.txt
+   pip install -e . --group test
    ```
 
 ## Configuration
