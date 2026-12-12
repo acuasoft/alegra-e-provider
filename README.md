@@ -5,9 +5,9 @@ This project provides an API client for the Alegra platform using the `pydantic`
 ## Installation
 
 1. Clone the repository.
-2. Install the package, plus the test dependencies if you are going to run the tests:
+2. Install the package and the test dependencies with [uv](https://docs.astral.sh/uv/) (versions come from `uv.lock`):
    ```sh
-   pip install -e . --group test
+   uv sync --group test
    ```
 
 ## Configuration
